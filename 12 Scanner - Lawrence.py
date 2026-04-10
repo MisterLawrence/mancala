@@ -79,6 +79,10 @@ def scan_tumor(scan, tumor):
 '''
  This function converts a 2d int array into a 1D string
  array to make it easier to search.
+ input/arguments:
+     grid - the scanner
+ output/returns:
+     none
 '''
 def convert_to_string(grid):
 
